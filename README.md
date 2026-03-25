@@ -215,4 +215,7 @@ It is suitable for:
 
 - assistive mobility systems  
 - smart wheelchair prototypes  
-- embedded robotics applications  
+- embedded robotics applications
+
+## Wiring Diagram
+![Wiring Diagram](images/wiring_diagram_page-0001.jpg)
